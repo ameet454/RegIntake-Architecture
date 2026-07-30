@@ -4,6 +4,10 @@
 
 > **Source is private** (commercial product). This page documents the architecture. A live demo is available on request — ameetkumar454@gmail.com.
 
+![RegIntake compliance workspace dashboard — verification stats and active regulatory projects](screenshots/dashboard.png)
+
+*The desktop app (Electron, fully local): a CDSCO Form MD-14 dossier tracked across 48 clauses, with pass/unverified/gap counts driven by the verification engine. Shown in demo simulation mode — no client data.*
+
 ## Why it exists
 
 Reviewing evidence against requirements or checklists is slow, and pure-LLM reviews are unauditable: the model says "Pass" and nobody can trace why. RegIntake makes the verdict *structured and challengeable* — every verdict carries its evidence, unsupported verdicts are automatically downgraded, and a human reviewer always has the last word.
@@ -23,6 +27,12 @@ flowchart LR
     H --> I
     I --> J[Audit history]
 ```
+
+## The workbench
+
+![Clause-by-clause workbench — requirement description, expected evidence rubric, verified checklist and release gate](screenshots/workbench.png)
+
+*Each clause carries its requirement text, an expected-evidence rubric, severity, and an AI-assessment status. The run cannot be released until every clause is evaluated and verified — the release gate is structural, not advisory.*
 
 ## What makes it trustworthy
 
